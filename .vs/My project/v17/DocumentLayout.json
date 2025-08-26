@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\My project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|f:\\my project\\assets\\scenes\\script\\dichuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\dichuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|F:\\My project\\assets\\scenes\\script\\click.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\click.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|F:\\My project\\assets\\scenes\\script\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|F:\\My project\\assets\\scenes\\script\\taocot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\taocot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|F:\\My project\\assets\\scenes\\script\\gamestart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\gamestart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dichuyen.cs",
+              "DocumentMoniker": "F:\\My project\\Assets\\Scenes\\script\\dichuyen.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\script\\dichuyen.cs",
+              "ToolTip": "F:\\My project\\Assets\\Scenes\\script\\dichuyen.cs",
+              "RelativeToolTip": "Assets\\Scenes\\script\\dichuyen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T03:47:22.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "point.cs",
+              "DocumentMoniker": "F:\\My project\\Assets\\Scenes\\script\\point.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\script\\point.cs",
+              "ToolTip": "F:\\My project\\Assets\\Scenes\\script\\point.cs",
+              "RelativeToolTip": "Assets\\Scenes\\script\\point.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T03:24:19.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "click.cs",
+              "DocumentMoniker": "F:\\My project\\Assets\\Scenes\\script\\click.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\script\\click.cs",
+              "ToolTip": "F:\\My project\\Assets\\Scenes\\script\\click.cs",
+              "RelativeToolTip": "Assets\\Scenes\\script\\click.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T03:02:36.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "taocot.cs",
+              "DocumentMoniker": "F:\\My project\\Assets\\Scenes\\script\\taocot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\script\\taocot.cs",
+              "ToolTip": "F:\\My project\\Assets\\Scenes\\script\\taocot.cs",
+              "RelativeToolTip": "Assets\\Scenes\\script\\taocot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T14:11:34.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "gamestart.cs",
+              "DocumentMoniker": "F:\\My project\\Assets\\Scenes\\script\\gamestart.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\script\\gamestart.cs",
+              "ToolTip": "F:\\My project\\Assets\\Scenes\\script\\gamestart.cs",
+              "RelativeToolTip": "Assets\\Scenes\\script\\gamestart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T13:37:51.269Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
